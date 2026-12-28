@@ -28,3 +28,4 @@ deploy/milvus/user.yaml
 agent-service/notebooks/
 agent-service/*.md
 agent-service/app/test.py
+!agent-service/README.md
