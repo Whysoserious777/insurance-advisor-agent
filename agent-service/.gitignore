@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.ruff_cache/
+.uvcache/
+.ipynb_checkpoints/
+logs/
+*.log
