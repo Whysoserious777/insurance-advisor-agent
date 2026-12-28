@@ -1,7 +1,7 @@
 [project]
 name = "agent-service"
 version = "0.1.0"
-description = "Add your description here"
+description = "安心保智能顾问：多轮保险咨询、方案确认与条款混合检索"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
